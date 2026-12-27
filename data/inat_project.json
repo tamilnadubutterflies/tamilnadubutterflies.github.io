@@ -4,25 +4,25 @@
     "slug": "butterflies-of-tamil-nadu",
     "title": "Butterflies of Tamil Nadu",
     "url": "https://www.inaturalist.org/projects/butterflies-of-tamil-nadu",
-    "fetchedAt": "2026-12-20T07:34:50Z",
-    "observations": 71366,
-    "researchGrade": 58681,
-    "speciesCount": 357,
-    "observersCount": 3036
+    "fetchedAt": "2026-12-27T08:10:15Z",
+    "observations": 71795,
+    "researchGrade": 58996,
+    "speciesCount": 356,
+    "observersCount": 3070
   },
   "months": [
-    3818,
-    2772,
-    2467,
-    4163,
-    4063,
-    6548,
-    8387,
+    3820,
+    2774,
+    2468,
+    4164,
+    4064,
+    6551,
+    8389,
     7711,
-    11197,
-    6999,
-    6363,
-    6273
+    11199,
+    7005,
+    6368,
+    6660
   ],
   "topSpecies": [
     {
@@ -30,7 +30,7 @@
       "name": "Plain Tiger",
       "slug": "danaus-chrysippus",
       "taxonId": 67835,
-      "count": 3420,
+      "count": 3440,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/58977135/medium.jpg"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Tawny Coster",
       "slug": "acraea-terpsicore",
       "taxonId": 180386,
-      "count": 2228,
+      "count": 2258,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/207703103/medium.jpg"
     },
     {
@@ -46,7 +46,7 @@
       "name": "Lemon Pansy",
       "slug": "junonia-lemonias",
       "taxonId": 51785,
-      "count": 2162,
+      "count": 2168,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/321609056/medium.jpg"
     },
     {
@@ -54,7 +54,7 @@
       "name": "Common Mormon",
       "slug": "papilio-polytes",
       "taxonId": 51588,
-      "count": 1765,
+      "count": 1785,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/546296359/medium.jpg"
     },
     {
@@ -62,7 +62,7 @@
       "name": "Common Crow",
       "slug": "euploea-core",
       "taxonId": 130767,
-      "count": 1748,
+      "count": 1754,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/3872732/medium.jpg"
     },
     {
@@ -70,7 +70,7 @@
       "name": "Lime Butterfly",
       "slug": "papilio-demoleus",
       "taxonId": 51583,
-      "count": 1709,
+      "count": 1714,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/170129633/medium.jpg"
     },
     {
@@ -78,7 +78,7 @@
       "name": "Common Emigrant",
       "slug": "catopsilia-pomona",
       "taxonId": 133443,
-      "count": 1518,
+      "count": 1521,
       "thumb": "https://static.inaturalist.org/photos/209494448/medium.jpg"
     },
     {
@@ -86,7 +86,7 @@
       "name": "Chocolate Pansy",
       "slug": "junonia-iphita",
       "taxonId": 125570,
-      "count": 1453,
+      "count": 1456,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/29140204/medium.jpeg"
     },
     {
@@ -94,7 +94,7 @@
       "name": "Mottled Emigrant",
       "slug": "catopsilia-pyranthe",
       "taxonId": 143076,
-      "count": 1430,
+      "count": 1433,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/584294732/medium.jpg"
     },
     {
@@ -102,7 +102,7 @@
       "name": "Common Pierrot",
       "slug": "castalius-rosimon",
       "taxonId": 51567,
-      "count": 1326,
+      "count": 1360,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/73348186/medium.jpg"
     },
     {
@@ -110,7 +110,7 @@
       "name": "Crimson Rose",
       "slug": "pachliopta-hector",
       "taxonId": 465804,
-      "count": 1244,
+      "count": 1267,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/4979/medium.jpg"
     },
     {
@@ -118,7 +118,7 @@
       "name": "Common Grass Yellow",
       "slug": "eurema-hecabe",
       "taxonId": 51614,
-      "count": 1224,
+      "count": 1235,
       "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/340509092/medium.jpg"
     }
   ],
@@ -132,19 +132,19 @@
     {
       "login": "nambirajan",
       "name": "Nambirajan",
-      "observations": 2037,
+      "observations": 2041,
       "species": 116
     },
     {
       "login": "ritu2008",
       "name": "Ritu",
       "observations": 1881,
-      "species": 127
+      "species": 126
     },
     {
       "login": "sevvaambal",
       "name": "Krishnakumar S D",
-      "observations": 1800,
+      "observations": 1817,
       "species": 93
     },
     {
@@ -156,7 +156,7 @@
     {
       "login": "vidswami",
       "name": "Vidhya Swaminathan",
-      "observations": 1228,
+      "observations": 1236,
       "species": 75
     },
     {
@@ -168,7 +168,7 @@
     {
       "login": "naveen98",
       "name": "Naveen kumar",
-      "observations": 1169,
+      "observations": 1170,
       "species": 118
     },
     {
@@ -180,8 +180,8 @@
     {
       "login": "esplora",
       "name": "Aparna Shyam",
-      "observations": 952,
-      "species": 64
+      "observations": 980,
+      "species": 65
     },
     {
       "login": "sandhiyabaskaran",
@@ -192,165 +192,165 @@
     {
       "login": "alagu",
       "name": "Alagu Raj",
-      "observations": 762,
-      "species": 135
+      "observations": 787,
+      "species": 139
     }
   ],
   "recent": [
     {
-      "id": 420995405,
-      "observedOn": "2026-12-20",
-      "taxonName": "Acraea terpsicore",
-      "commonName": "Tawny Coster",
-      "scientific": "Acraea terpsicore",
-      "slug": "acraea-terpsicore",
-      "place": "Mathias Nagar",
-      "user": "Geethanjali Rajaram",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/776150360/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420995405",
-      "quality": "needs_id"
-    },
-    {
-      "id": 420984076,
-      "observedOn": "2026-12-20",
-      "taxonName": "Pachliopta hector",
-      "commonName": "Crimson Rose",
-      "scientific": "Pachliopta hector",
-      "slug": "pachliopta-hector",
-      "place": "4XGM+9P",
-      "user": "Dhanumikha N",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/776125608/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420984076",
+      "id": 422041484,
+      "observedOn": "2026-12-27",
+      "taxonName": "Eurema hecabe",
+      "commonName": "Common Grass Yellow",
+      "scientific": "Eurema hecabe",
+      "slug": "eurema-hecabe",
+      "place": "Sri Ram Nagar South",
+      "user": "jayanthikrish",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/778307505/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/422041484",
       "quality": "research"
     },
     {
-      "id": 420980999,
-      "observedOn": "2026-12-20",
-      "taxonName": "Ariadne ariadne",
-      "commonName": "Angled Castor",
-      "scientific": "Ariadne ariadne",
-      "slug": "ariadne-ariadne",
-      "place": "G7 Apartment (faculty",
-      "user": "Pradeep Moise",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/776119439/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420980999",
+      "id": 422033700,
+      "observedOn": "2026-12-27",
+      "taxonName": "Talicada nyseus",
+      "commonName": "Red Pierrot",
+      "scientific": "Talicada nyseus",
+      "slug": "talicada-nyseus",
+      "place": "2V86+WGM",
+      "user": "Raju Rajan",
+      "thumb": "https://static.inaturalist.org/photos/778292985/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/422033700",
       "quality": "research"
     },
     {
-      "id": 420995684,
-      "observedOn": "2026-12-20",
-      "taxonName": "Jamides celeno",
-      "commonName": "Common Cerulean",
-      "scientific": "Jamides celeno",
-      "slug": "jamides-celeno",
+      "id": 422038546,
+      "observedOn": "2026-12-27",
+      "taxonName": "Danaus chrysippus",
+      "commonName": "Plain Tiger",
+      "scientific": "Danaus chrysippus",
+      "slug": "danaus-chrysippus",
       "place": "India",
       "user": "Aparna Shyam",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/776148599/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420995684",
-      "quality": "needs_id"
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/778299979/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/422038546",
+      "quality": "research"
     },
     {
-      "id": 420995767,
-      "observedOn": "2026-12-20",
-      "taxonName": "Eurema",
-      "commonName": "Grass Yellows",
-      "scientific": "",
-      "slug": "",
-      "place": "Kaveripakkam",
-      "user": "AKSHAY KUMAR",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/776150791/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420995767",
-      "quality": "needs_id"
+      "id": 422038522,
+      "observedOn": "2026-12-27",
+      "taxonName": "Tirumala limniace",
+      "commonName": "Blue Tiger",
+      "scientific": "Tirumala limniace",
+      "slug": "tirumala-limniace",
+      "place": "India",
+      "user": "Aparna Shyam",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/778299376/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/422038522",
+      "quality": "research"
     },
     {
-      "id": 420995679,
-      "observedOn": "2026-12-20",
+      "id": 422038521,
+      "observedOn": "2026-12-27",
       "taxonName": "Danaus genutia",
       "commonName": "Striped Tiger",
       "scientific": "Danaus genutia",
       "slug": "danaus-genutia",
       "place": "India",
       "user": "Aparna Shyam",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/776147988/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420995679",
-      "quality": "needs_id"
-    },
-    {
-      "id": 420995669,
-      "observedOn": "2026-12-20",
-      "taxonName": "Pachliopta hector",
-      "commonName": "Crimson Rose",
-      "scientific": "Pachliopta hector",
-      "slug": "pachliopta-hector",
-      "place": "India",
-      "user": "Aparna Shyam",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/776147388/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420995669",
-      "quality": "needs_id"
-    },
-    {
-      "id": 420981034,
-      "observedOn": "2026-12-20",
-      "taxonName": "Eurema hecabe",
-      "commonName": "Common Grass Yellow",
-      "scientific": "Eurema hecabe",
-      "slug": "eurema-hecabe",
-      "place": "C1-10",
-      "user": "Pradeep Moise",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/776119555/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420981034",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/778299329/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/422038521",
       "quality": "research"
     },
     {
-      "id": 420867968,
-      "observedOn": "2026-12-19",
-      "taxonName": "Melanitis leda",
-      "commonName": "Common Evening Brown",
-      "scientific": "Melanitis leda",
-      "slug": "melanitis-leda",
-      "place": "Erode",
-      "user": "Krishnakumar S D",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/775896877/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420867968",
+      "id": 422036795,
+      "observedOn": "2026-12-27",
+      "taxonName": "Zizina otis",
+      "commonName": "Lesser Grass Blue",
+      "scientific": "Zizina otis",
+      "slug": "zizina-otis",
+      "place": "India",
+      "user": "Aparna Shyam",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/778297102/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/422036795",
       "quality": "research"
     },
     {
-      "id": 420870081,
-      "observedOn": "2026-12-19",
-      "taxonName": "Suastus gremius",
-      "commonName": "Indian Palm Bob",
-      "scientific": "Suastus gremius",
-      "slug": "suastus-gremius",
-      "place": "India",
-      "user": "Aparna Shyam",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/775898598/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420870081",
+      "id": 421880312,
+      "observedOn": "2026-12-26",
+      "taxonName": "Papilio polytes",
+      "commonName": "Common Mormon",
+      "scientific": "Papilio polytes",
+      "slug": "papilio-polytes",
+      "place": "JMM8+J4",
+      "user": "gluestershire",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/777978188/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/421880312",
       "quality": "needs_id"
     },
     {
-      "id": 420870067,
-      "observedOn": "2026-12-19",
-      "taxonName": "Jamides celeno",
-      "commonName": "Common Cerulean",
-      "scientific": "Jamides celeno",
-      "slug": "jamides-celeno",
-      "place": "India",
-      "user": "Aparna Shyam",
-      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/775898565/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420870067",
+      "id": 421873429,
+      "observedOn": "2026-12-26",
+      "taxonName": "Spialia galba",
+      "commonName": "Indian Skipper",
+      "scientific": "Spialia galba",
+      "slug": "spialia-galba",
+      "place": "Tamil Nadu, IN",
+      "user": "Deepika. M",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/777964317/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/421873429",
+      "quality": "needs_id"
+    },
+    {
+      "id": 421933785,
+      "observedOn": "2026-12-26",
+      "taxonName": "Acraea terpsicore",
+      "commonName": "Tawny Coster",
+      "scientific": "Acraea terpsicore",
+      "slug": "acraea-terpsicore",
+      "place": "Adyar River Trail",
+      "user": "umeshmani",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/778083790/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/421933785",
       "quality": "research"
     },
     {
-      "id": 420880736,
-      "observedOn": "2026-12-19",
-      "taxonName": "Jamides celeno",
-      "commonName": "Common Cerulean",
-      "scientific": "Jamides celeno",
-      "slug": "jamides-celeno",
-      "place": "Easwaran Temple St",
-      "user": "Nambirajan",
-      "thumb": "https://static.inaturalist.org/photos/775922254/medium.jpg",
-      "url": "https://www.inaturalist.org/observations/420880736",
+      "id": 421872081,
+      "observedOn": "2026-12-26",
+      "taxonName": "Euchrysops cnejus",
+      "commonName": "Gram Blue",
+      "scientific": "Euchrysops cnejus",
+      "slug": "euchrysops-cnejus",
+      "place": "periyeripatti lake near",
+      "user": "vasensuli",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/777961002/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/421872081",
+      "quality": "needs_id"
+    },
+    {
+      "id": 422038870,
+      "observedOn": "2026-12-26",
+      "taxonName": "Catopsilia pyranthe",
+      "commonName": "Mottled Emigrant",
+      "scientific": "Catopsilia pyranthe",
+      "slug": "catopsilia-pyranthe",
+      "place": "Oragadam",
+      "user": "Kalpana Jayaraman",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/778301856/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/422038870",
+      "quality": "research"
+    },
+    {
+      "id": 421933677,
+      "observedOn": "2026-12-26",
+      "taxonName": "Pareronia anais",
+      "commonName": "Common Wanderer",
+      "scientific": "",
+      "slug": "",
+      "place": "Adyar River Trail",
+      "user": "umeshmani",
+      "thumb": "https://inaturalist-open-data.s3.amazonaws.com/photos/778082559/medium.jpg",
+      "url": "https://www.inaturalist.org/observations/421933677",
       "quality": "research"
     }
   ],
@@ -375,7 +375,7 @@
     },
     "Graphium doson": {
       "taxonId": 51576,
-      "count": 630,
+      "count": 634,
       "months": [
         8,
         6,
@@ -388,12 +388,12 @@
         127,
         61,
         37,
-        27
+        31
       ]
     },
     "Graphium agamemnon": {
       "taxonId": 51581,
-      "count": 384,
+      "count": 385,
       "months": [
         37,
         28,
@@ -406,7 +406,7 @@
         49,
         20,
         43,
-        38
+        39
       ]
     },
     "Graphium antiphates": {
@@ -483,7 +483,7 @@
     },
     "Pachliopta hector": {
       "taxonId": 465804,
-      "count": 1244,
+      "count": 1267,
       "months": [
         76,
         46,
@@ -494,9 +494,9 @@
         152,
         163,
         245,
-        180,
+        181,
         107,
-        101
+        122
       ]
     },
     "Troides minos": {
@@ -537,7 +537,7 @@
     },
     "Papilio polytes": {
       "taxonId": 51588,
-      "count": 1765,
+      "count": 1785,
       "months": [
         83,
         54,
@@ -550,7 +550,7 @@
         262,
         146,
         177,
-        209
+        228
       ]
     },
     "Papilio dravidarum": {
@@ -573,7 +573,7 @@
     },
     "Papilio daksha": {
       "taxonId": 1475920,
-      "count": 67,
+      "count": 68,
       "months": [
         2,
         0,
@@ -584,7 +584,7 @@
         5,
         4,
         5,
-        14,
+        15,
         6,
         2
       ]
@@ -609,25 +609,25 @@
     },
     "Papilio demoleus": {
       "taxonId": 51583,
-      "count": 1709,
+      "count": 1714,
       "months": [
         31,
         19,
         20,
         67,
         130,
-        326,
+        327,
         482,
         199,
         160,
         97,
-        97,
-        59
+        98,
+        62
       ]
     },
     "Papilio paris": {
       "taxonId": 146651,
-      "count": 38,
+      "count": 40,
       "months": [
         0,
         0,
@@ -645,7 +645,7 @@
     },
     "Papilio crino": {
       "taxonId": 124567,
-      "count": 427,
+      "count": 428,
       "months": [
         18,
         4,
@@ -658,7 +658,7 @@
         61,
         39,
         41,
-        43
+        44
       ]
     },
     "Papilio buddha": {
@@ -717,7 +717,7 @@
     },
     "Eurema hecabe": {
       "taxonId": 51614,
-      "count": 1224,
+      "count": 1235,
       "months": [
         78,
         46,
@@ -730,7 +730,7 @@
         269,
         111,
         139,
-        127
+        138
       ]
     },
     "Eurema laeta": {
@@ -771,7 +771,7 @@
     },
     "Catopsilia pomona": {
       "taxonId": 133443,
-      "count": 1518,
+      "count": 1521,
       "months": [
         50,
         28,
@@ -784,25 +784,25 @@
         217,
         101,
         97,
-        99
+        102
       ]
     },
     "Catopsilia pyranthe": {
       "taxonId": 143076,
-      "count": 1430,
+      "count": 1433,
       "months": [
         43,
         35,
         13,
         54,
         107,
-        159,
+        160,
         182,
         174,
         314,
         149,
         119,
-        78
+        80
       ]
     },
     "Colias nilagiriensis": {
@@ -825,7 +825,7 @@
     },
     "Colotis amata": {
       "taxonId": 372213,
-      "count": 457,
+      "count": 458,
       "months": [
         8,
         5,
@@ -838,7 +838,7 @@
         88,
         64,
         20,
-        30
+        31
       ]
     },
     "Colotis danae": {
@@ -861,7 +861,7 @@
     },
     "Colotis etrida": {
       "taxonId": 474520,
-      "count": 95,
+      "count": 97,
       "months": [
         2,
         1,
@@ -874,12 +874,12 @@
         13,
         5,
         7,
-        6
+        7
       ]
     },
     "Colotis aurora": {
       "taxonId": 504112,
-      "count": 490,
+      "count": 492,
       "months": [
         33,
         33,
@@ -892,12 +892,12 @@
         85,
         46,
         44,
-        49
+        51
       ]
     },
     "Colotis fausta": {
       "taxonId": 446977,
-      "count": 95,
+      "count": 96,
       "months": [
         1,
         1,
@@ -910,7 +910,7 @@
         12,
         12,
         10,
-        7
+        8
       ]
     },
     "Ixias marianne": {
@@ -933,7 +933,7 @@
     },
     "Ixias pyrene": {
       "taxonId": 154515,
-      "count": 270,
+      "count": 274,
       "months": [
         6,
         8,
@@ -946,12 +946,12 @@
         43,
         17,
         28,
-        36
+        40
       ]
     },
     "Hebomoia glaucippe": {
       "taxonId": 146572,
-      "count": 280,
+      "count": 281,
       "months": [
         6,
         5,
@@ -964,7 +964,7 @@
         51,
         24,
         20,
-        25
+        26
       ]
     },
     "Pareronia ceylanica": {
@@ -987,7 +987,7 @@
     },
     "Appias libythea": {
       "taxonId": 70177,
-      "count": 163,
+      "count": 165,
       "months": [
         3,
         3,
@@ -999,7 +999,7 @@
         10,
         24,
         21,
-        17,
+        19,
         9
       ]
     },
@@ -1095,7 +1095,7 @@
     },
     "Pieris canidia": {
       "taxonId": 125593,
-      "count": 44,
+      "count": 45,
       "months": [
         1,
         4,
@@ -1108,12 +1108,12 @@
         6,
         12,
         2,
-        3
+        4
       ]
     },
     "Cepora nerissa": {
       "taxonId": 51791,
-      "count": 1040,
+      "count": 1043,
       "months": [
         28,
         44,
@@ -1126,7 +1126,7 @@
         136,
         91,
         111,
-        96
+        99
       ]
     },
     "Cepora nadina": {
@@ -1167,7 +1167,7 @@
     },
     "Delias eucharis": {
       "taxonId": 143383,
-      "count": 571,
+      "count": 581,
       "months": [
         78,
         20,
@@ -1180,12 +1180,12 @@
         74,
         42,
         91,
-        107
+        117
       ]
     },
     "Leptosia nina": {
       "taxonId": 52067,
-      "count": 365,
+      "count": 370,
       "months": [
         26,
         28,
@@ -1198,12 +1198,12 @@
         60,
         33,
         36,
-        49
+        54
       ]
     },
     "Belenois aurota": {
       "taxonId": 125577,
-      "count": 485,
+      "count": 486,
       "months": [
         4,
         18,
@@ -1216,7 +1216,7 @@
         36,
         30,
         23,
-        21
+        22
       ]
     },
     "Libythea myrrha": {
@@ -1257,7 +1257,7 @@
     },
     "Parantica aglea": {
       "taxonId": 133927,
-      "count": 100,
+      "count": 99,
       "months": [
         4,
         5,
@@ -1269,7 +1269,7 @@
         5,
         15,
         2,
-        12,
+        11,
         9
       ]
     },
@@ -1293,7 +1293,7 @@
     },
     "Tirumala limniace": {
       "taxonId": 143257,
-      "count": 1135,
+      "count": 1137,
       "months": [
         81,
         51,
@@ -1306,7 +1306,7 @@
         173,
         135,
         116,
-        93
+        95
       ]
     },
     "Tirumala septentrionis": {
@@ -1329,7 +1329,7 @@
     },
     "Danaus genutia": {
       "taxonId": 146923,
-      "count": 813,
+      "count": 820,
       "months": [
         88,
         47,
@@ -1342,30 +1342,30 @@
         124,
         65,
         46,
-        60
+        67
       ]
     },
     "Danaus chrysippus": {
       "taxonId": 67835,
-      "count": 3420,
+      "count": 3440,
       "months": [
-        174,
+        175,
         119,
         96,
         329,
         315,
         418,
-        383,
+        384,
         289,
         535,
         331,
         231,
-        173
+        188
       ]
     },
     "Euploea sylvester": {
       "taxonId": 358894,
-      "count": 539,
+      "count": 540,
       "months": [
         7,
         2,
@@ -1378,7 +1378,7 @@
         93,
         53,
         21,
-        22
+        23
       ]
     },
     "Euploea klugii": {
@@ -1401,7 +1401,7 @@
     },
     "Euploea core": {
       "taxonId": 130767,
-      "count": 1748,
+      "count": 1754,
       "months": [
         109,
         71,
@@ -1414,7 +1414,7 @@
         318,
         142,
         139,
-        154
+        160
       ]
     },
     "Idea malabarica": {
@@ -1455,7 +1455,7 @@
     },
     "Charaxes agrarius": {
       "taxonId": 244395,
-      "count": 99,
+      "count": 100,
       "months": [
         1,
         1,
@@ -1468,7 +1468,7 @@
         13,
         7,
         15,
-        10
+        11
       ]
     },
     "Charaxes schreiber": {
@@ -1527,11 +1527,11 @@
     },
     "Elymnias hypermnestra": {
       "taxonId": 51784,
-      "count": 394,
+      "count": 397,
       "months": [
         81,
         47,
-        51,
+        52,
         28,
         11,
         14,
@@ -1540,12 +1540,12 @@
         30,
         25,
         36,
-        52
+        54
       ]
     },
     "Elymnias caudata": {
       "taxonId": 425266,
-      "count": 76,
+      "count": 77,
       "months": [
         5,
         4,
@@ -1558,12 +1558,12 @@
         24,
         6,
         3,
-        10
+        11
       ]
     },
     "Melanitis leda": {
       "taxonId": 51584,
-      "count": 894,
+      "count": 896,
       "months": [
         79,
         66,
@@ -1576,7 +1576,7 @@
         110,
         115,
         110,
-        121
+        123
       ]
     },
     "Melanitis phedima": {
@@ -1689,7 +1689,7 @@
     },
     "Mycalesis perseus": {
       "taxonId": 143265,
-      "count": 316,
+      "count": 318,
       "months": [
         31,
         14,
@@ -1702,7 +1702,7 @@
         65,
         28,
         42,
-        44
+        46
       ]
     },
     "Mycalesis mineus": {
@@ -1743,10 +1743,10 @@
     },
     "Mycalesis subdita": {
       "taxonId": 883285,
-      "count": 212,
+      "count": 217,
       "months": [
         3,
-        1,
+        2,
         3,
         7,
         6,
@@ -1756,7 +1756,7 @@
         41,
         20,
         28,
-        29
+        33
       ]
     },
     "Mycalesis junonia": {
@@ -1869,7 +1869,7 @@
     },
     "Ypthima asterope": {
       "taxonId": 347592,
-      "count": 87,
+      "count": 88,
       "months": [
         7,
         3,
@@ -1882,12 +1882,12 @@
         10,
         11,
         12,
-        17
+        18
       ]
     },
     "Ypthima baldus": {
       "taxonId": 52100,
-      "count": 303,
+      "count": 304,
       "months": [
         30,
         19,
@@ -1900,12 +1900,12 @@
         54,
         31,
         28,
-        31
+        32
       ]
     },
     "Ypthima ceylonica": {
       "taxonId": 196809,
-      "count": 463,
+      "count": 468,
       "months": [
         15,
         17,
@@ -1913,12 +1913,12 @@
         27,
         24,
         28,
-        44,
+        45,
         38,
         71,
         53,
         51,
-        80
+        84
       ]
     },
     "Ypthima ypthimoides": {
@@ -2031,20 +2031,20 @@
     },
     "Acraea terpsicore": {
       "taxonId": 180386,
-      "count": 2228,
+      "count": 2258,
       "months": [
         130,
-        91,
+        92,
         60,
         116,
         64,
         135,
         293,
         300,
-        370,
+        371,
         232,
         184,
-        228
+        255
       ]
     },
     "Cethosia mahratta": {
@@ -2067,7 +2067,7 @@
     },
     "Argynnis hybrida": {
       "taxonId": 323769,
-      "count": 60,
+      "count": 62,
       "months": [
         1,
         2,
@@ -2080,7 +2080,7 @@
         2,
         8,
         9,
-        9
+        11
       ]
     },
     "Argynnis castetsi": {
@@ -2121,7 +2121,7 @@
     },
     "Phalanta phalantha": {
       "taxonId": 125543,
-      "count": 609,
+      "count": 613,
       "months": [
         17,
         12,
@@ -2134,7 +2134,7 @@
         77,
         41,
         68,
-        44
+        48
       ]
     },
     "Vindula erota": {
@@ -2175,12 +2175,12 @@
     },
     "Cupha erymanthis": {
       "taxonId": 155512,
-      "count": 169,
+      "count": 170,
       "months": [
         8,
         5,
         7,
-        17,
+        18,
         23,
         17,
         7,
@@ -2193,7 +2193,7 @@
     },
     "Moduza procris": {
       "taxonId": 182754,
-      "count": 103,
+      "count": 104,
       "months": [
         5,
         0,
@@ -2206,7 +2206,7 @@
         19,
         12,
         11,
-        18
+        19
       ]
     },
     "Athyma perius": {
@@ -2229,13 +2229,13 @@
     },
     "Athyma ranga": {
       "taxonId": 354871,
-      "count": 23,
+      "count": 24,
       "months": [
         4,
         1,
         2,
         0,
-        3,
+        4,
         3,
         1,
         1,
@@ -2283,7 +2283,7 @@
     },
     "Pantoporia hordonia": {
       "taxonId": 146910,
-      "count": 148,
+      "count": 150,
       "months": [
         7,
         9,
@@ -2296,7 +2296,7 @@
         19,
         20,
         29,
-        21
+        23
       ]
     },
     "Pantoporia sandaka": {
@@ -2319,7 +2319,7 @@
     },
     "Neptis hylas": {
       "taxonId": 130339,
-      "count": 765,
+      "count": 770,
       "months": [
         98,
         65,
@@ -2332,12 +2332,12 @@
         108,
         61,
         75,
-        98
+        103
       ]
     },
     "Neptis jumbah": {
       "taxonId": 346943,
-      "count": 169,
+      "count": 170,
       "months": [
         13,
         8,
@@ -2348,7 +2348,7 @@
         17,
         10,
         8,
-        14,
+        15,
         12,
         19
       ]
@@ -2445,7 +2445,7 @@
     },
     "Euthalia aconthea": {
       "taxonId": 51586,
-      "count": 321,
+      "count": 322,
       "months": [
         20,
         21,
@@ -2456,7 +2456,7 @@
         29,
         38,
         44,
-        36,
+        37,
         36,
         27
       ]
@@ -2553,7 +2553,7 @@
     },
     "Byblia ilithyia": {
       "taxonId": 349135,
-      "count": 345,
+      "count": 349,
       "months": [
         22,
         12,
@@ -2566,12 +2566,12 @@
         44,
         51,
         44,
-        36
+        40
       ]
     },
     "Ariadne ariadne": {
       "taxonId": 146575,
-      "count": 664,
+      "count": 671,
       "months": [
         45,
         31,
@@ -2582,14 +2582,14 @@
         64,
         75,
         85,
-        73,
+        74,
         80,
-        71
+        77
       ]
     },
     "Ariadne merione": {
       "taxonId": 51612,
-      "count": 739,
+      "count": 745,
       "months": [
         63,
         44,
@@ -2600,14 +2600,14 @@
         54,
         58,
         127,
-        76,
+        77,
         110,
-        115
+        120
       ]
     },
     "Rohana parisatis": {
       "taxonId": 208720,
-      "count": 24,
+      "count": 25,
       "months": [
         0,
         0,
@@ -2620,7 +2620,7 @@
         1,
         6,
         0,
-        1
+        2
       ]
     },
     "Euripus consimilis": {
@@ -2679,7 +2679,7 @@
     },
     "Kaniska canace": {
       "taxonId": 125589,
-      "count": 65,
+      "count": 66,
       "months": [
         6,
         2,
@@ -2692,12 +2692,12 @@
         8,
         3,
         5,
-        5
+        6
       ]
     },
     "Junonia orithya": {
       "taxonId": 51566,
-      "count": 416,
+      "count": 418,
       "months": [
         6,
         12,
@@ -2710,30 +2710,30 @@
         71,
         29,
         46,
-        34
+        36
       ]
     },
     "Junonia hierta": {
       "taxonId": 68423,
-      "count": 372,
+      "count": 375,
       "months": [
         21,
         9,
         8,
         11,
         12,
-        29,
+        30,
         70,
         48,
         49,
         33,
         43,
-        38
+        40
       ]
     },
     "Junonia iphita": {
       "taxonId": 125570,
-      "count": 1453,
+      "count": 1456,
       "months": [
         103,
         63,
@@ -2746,7 +2746,7 @@
         251,
         169,
         123,
-        161
+        164
       ]
     },
     "Junonia atlites": {
@@ -2769,7 +2769,7 @@
     },
     "Junonia almana": {
       "taxonId": 51654,
-      "count": 629,
+      "count": 632,
       "months": [
         18,
         24,
@@ -2782,12 +2782,12 @@
         101,
         63,
         61,
-        25
+        28
       ]
     },
     "Junonia lemonias": {
       "taxonId": 51785,
-      "count": 2162,
+      "count": 2168,
       "months": [
         74,
         45,
@@ -2799,15 +2799,15 @@
         334,
         392,
         192,
-        155,
-        158
+        154,
+        165
       ]
     },
     "Hypolimnas bolina": {
       "taxonId": 70174,
-      "count": 1004,
+      "count": 1013,
       "months": [
-        40,
+        41,
         23,
         33,
         30,
@@ -2817,13 +2817,13 @@
         95,
         184,
         179,
-        113,
-        102
+        115,
+        108
       ]
     },
     "Hypolimnas misippus": {
       "taxonId": 51578,
-      "count": 740,
+      "count": 744,
       "months": [
         59,
         41,
@@ -2835,8 +2835,8 @@
         53,
         83,
         78,
-        137,
-        99
+        138,
+        102
       ]
     },
     "Kallima horsfieldi": {
@@ -2877,7 +2877,7 @@
     },
     "Curetis thetis": {
       "taxonId": 336920,
-      "count": 365,
+      "count": 367,
       "months": [
         13,
         17,
@@ -2890,7 +2890,7 @@
         55,
         50,
         32,
-        27
+        29
       ]
     },
     "Curetis acuta": {
@@ -2931,7 +2931,7 @@
     },
     "Spalgis epius": {
       "taxonId": 144190,
-      "count": 170,
+      "count": 171,
       "months": [
         8,
         6,
@@ -2944,7 +2944,7 @@
         29,
         13,
         28,
-        6
+        7
       ]
     },
     "Cigaritis lohita": {
@@ -2967,7 +2967,7 @@
     },
     "Cigaritis vulcanus": {
       "taxonId": 52051,
-      "count": 416,
+      "count": 418,
       "months": [
         12,
         5,
@@ -2979,8 +2979,8 @@
         45,
         73,
         28,
-        42,
-        37
+        43,
+        38
       ]
     },
     "Cigaritis schistacea": {
@@ -3093,7 +3093,7 @@
     },
     "Anthene lycaenina": {
       "taxonId": 349164,
-      "count": 175,
+      "count": 176,
       "months": [
         6,
         7,
@@ -3106,7 +3106,7 @@
         34,
         29,
         17,
-        12
+        13
       ]
     },
     "Petrelaea dana": {
@@ -3165,7 +3165,7 @@
     },
     "Nacaduba kurava": {
       "taxonId": 179385,
-      "count": 72,
+      "count": 73,
       "months": [
         8,
         2,
@@ -3176,7 +3176,7 @@
         4,
         0,
         2,
-        7,
+        8,
         6,
         10
       ]
@@ -3255,7 +3255,7 @@
     },
     "Prosotas nora": {
       "taxonId": 125579,
-      "count": 344,
+      "count": 345,
       "months": [
         4,
         8,
@@ -3268,7 +3268,7 @@
         88,
         46,
         37,
-        11
+        12
       ]
     },
     "Prosotas dubiosa": {
@@ -3363,7 +3363,7 @@
     },
     "Jamides bochus": {
       "taxonId": 146669,
-      "count": 232,
+      "count": 233,
       "months": [
         7,
         20,
@@ -3376,12 +3376,12 @@
         18,
         9,
         6,
-        12
+        13
       ]
     },
     "Jamides celeno": {
       "taxonId": 52069,
-      "count": 1029,
+      "count": 1041,
       "months": [
         119,
         87,
@@ -3394,12 +3394,12 @@
         159,
         100,
         96,
-        122
+        134
       ]
     },
     "Jamides alecto": {
       "taxonId": 154058,
-      "count": 30,
+      "count": 31,
       "months": [
         0,
         0,
@@ -3412,12 +3412,12 @@
         1,
         3,
         1,
-        2
+        3
       ]
     },
     "Catochrysops strabo": {
       "taxonId": 198832,
-      "count": 486,
+      "count": 489,
       "months": [
         43,
         35,
@@ -3430,7 +3430,7 @@
         46,
         30,
         62,
-        69
+        72
       ]
     },
     "Catochrysops panormus": {
@@ -3471,7 +3471,7 @@
     },
     "Leptotes plinius": {
       "taxonId": 125596,
-      "count": 683,
+      "count": 686,
       "months": [
         57,
         55,
@@ -3484,12 +3484,12 @@
         100,
         52,
         63,
-        75
+        78
       ]
     },
     "Castalius rosimon": {
       "taxonId": 51567,
-      "count": 1326,
+      "count": 1360,
       "months": [
         121,
         67,
@@ -3502,12 +3502,12 @@
         214,
         148,
         124,
-        146
+        177
       ]
     },
     "Tarucus nara": {
       "taxonId": 359874,
-      "count": 81,
+      "count": 82,
       "months": [
         2,
         1,
@@ -3520,7 +3520,7 @@
         14,
         10,
         2,
-        6
+        7
       ]
     },
     "Tarucus callinara": {
@@ -3579,7 +3579,7 @@
     },
     "Zizeeria karsandra": {
       "taxonId": 125512,
-      "count": 860,
+      "count": 862,
       "months": [
         34,
         21,
@@ -3592,12 +3592,12 @@
         151,
         102,
         51,
-        29
+        31
       ]
     },
     "Zizina otis": {
       "taxonId": 125537,
-      "count": 756,
+      "count": 773,
       "months": [
         111,
         103,
@@ -3610,12 +3610,12 @@
         85,
         67,
         45,
-        92
+        109
       ]
     },
     "Pseudozizeeria maha": {
       "taxonId": 145642,
-      "count": 124,
+      "count": 125,
       "months": [
         4,
         5,
@@ -3633,7 +3633,7 @@
     },
     "Zizula hylax": {
       "taxonId": 198828,
-      "count": 875,
+      "count": 877,
       "months": [
         45,
         32,
@@ -3646,12 +3646,12 @@
         187,
         89,
         62,
-        39
+        41
       ]
     },
     "Talicada nyseus": {
       "taxonId": 51569,
-      "count": 304,
+      "count": 306,
       "months": [
         22,
         17,
@@ -3664,7 +3664,7 @@
         44,
         34,
         18,
-        33
+        35
       ]
     },
     "Azanus ubaldus": {
@@ -3741,7 +3741,7 @@
     },
     "Acytolepis puspa": {
       "taxonId": 320002,
-      "count": 163,
+      "count": 164,
       "months": [
         8,
         8,
@@ -3754,7 +3754,7 @@
         50,
         13,
         13,
-        13
+        14
       ]
     },
     "Acytolepis lilacea": {
@@ -3777,7 +3777,7 @@
     },
     "Celastrina lavendularis": {
       "taxonId": 319044,
-      "count": 47,
+      "count": 48,
       "months": [
         4,
         4,
@@ -3790,7 +3790,7 @@
         5,
         5,
         1,
-        3
+        4
       ]
     },
     "Udara akasa": {
@@ -3831,7 +3831,7 @@
     },
     "Euchrysops cnejus": {
       "taxonId": 125551,
-      "count": 627,
+      "count": 630,
       "months": [
         39,
         32,
@@ -3844,12 +3844,12 @@
         127,
         55,
         41,
-        43
+        46
       ]
     },
     "Freyeria putli": {
       "taxonId": 358755,
-      "count": 506,
+      "count": 507,
       "months": [
         73,
         42,
@@ -3862,12 +3862,12 @@
         50,
         36,
         51,
-        64
+        65
       ]
     },
     "Chilades pandava": {
       "taxonId": 1097646,
-      "count": 476,
+      "count": 478,
       "months": [
         6,
         2,
@@ -3879,8 +3879,8 @@
         74,
         72,
         43,
-        31,
-        38
+        32,
+        39
       ]
     },
     "Chilades parrhassius": {
@@ -3903,7 +3903,7 @@
     },
     "Chilades lajus": {
       "taxonId": 146696,
-      "count": 988,
+      "count": 992,
       "months": [
         29,
         20,
@@ -3916,7 +3916,7 @@
         134,
         87,
         83,
-        51
+        55
       ]
     },
     "Arhopala centaurus": {
@@ -4119,7 +4119,7 @@
     },
     "Tajuria cippus": {
       "taxonId": 204009,
-      "count": 53,
+      "count": 54,
       "months": [
         4,
         0,
@@ -4132,7 +4132,7 @@
         2,
         9,
         7,
-        5
+        6
       ]
     },
     "Tajuria melastigma": {
@@ -4299,7 +4299,7 @@
     },
     "Rathinda amor": {
       "taxonId": 204005,
-      "count": 157,
+      "count": 158,
       "months": [
         6,
         4,
@@ -4312,7 +4312,7 @@
         19,
         16,
         12,
-        16
+        17
       ]
     },
     "Cheritra freja": {
@@ -4353,7 +4353,7 @@
     },
     "Virachola isocrates": {
       "taxonId": 357420,
-      "count": 69,
+      "count": 70,
       "months": [
         11,
         5,
@@ -4366,7 +4366,7 @@
         2,
         8,
         7,
-        9
+        10
       ]
     },
     "Virachola perse": {
@@ -4389,7 +4389,7 @@
     },
     "Deudorix epijarbas": {
       "taxonId": 335667,
-      "count": 48,
+      "count": 49,
       "months": [
         3,
         1,
@@ -4402,7 +4402,7 @@
         2,
         5,
         7,
-        6
+        7
       ]
     },
     "Bindahara moorei": {
@@ -4443,7 +4443,7 @@
     },
     "Rapala manea": {
       "taxonId": 204126,
-      "count": 172,
+      "count": 177,
       "months": [
         6,
         9,
@@ -4456,7 +4456,7 @@
         20,
         22,
         21,
-        30
+        35
       ]
     },
     "Rapala varuna": {
@@ -4911,7 +4911,7 @@
     },
     "Pseudocoladenia dan": {
       "taxonId": 145652,
-      "count": 91,
+      "count": 92,
       "months": [
         10,
         5,
@@ -4924,7 +4924,7 @@
         13,
         12,
         13,
-        12
+        13
       ]
     },
     "Sarangesa purendra": {
@@ -4965,7 +4965,7 @@
     },
     "Spialia galba": {
       "taxonId": 333898,
-      "count": 402,
+      "count": 403,
       "months": [
         22,
         10,
@@ -4978,7 +4978,7 @@
         74,
         41,
         35,
-        42
+        43
       ]
     },
     "Baracus subditus": {
@@ -5163,7 +5163,7 @@
     },
     "Halpe hindu": {
       "taxonId": 786469,
-      "count": 91,
+      "count": 92,
       "months": [
         3,
         3,
@@ -5176,7 +5176,7 @@
         14,
         11,
         12,
-        15
+        16
       ]
     },
     "Arnetta mercara": {
@@ -5217,7 +5217,7 @@
     },
     "Iambrix salsala": {
       "taxonId": 145639,
-      "count": 305,
+      "count": 312,
       "months": [
         14,
         10,
@@ -5230,7 +5230,7 @@
         57,
         29,
         40,
-        37
+        44
       ]
     },
     "Psolos fuligo": {
@@ -5271,7 +5271,7 @@
     },
     "Notocrypta curvifascia": {
       "taxonId": 154363,
-      "count": 31,
+      "count": 32,
       "months": [
         1,
         2,
@@ -5284,7 +5284,7 @@
         11,
         3,
         3,
-        3
+        4
       ]
     },
     "Udaspes folus": {
@@ -5343,7 +5343,7 @@
     },
     "Hyarotis adrastus": {
       "taxonId": 324446,
-      "count": 25,
+      "count": 24,
       "months": [
         1,
         0,
@@ -5353,7 +5353,7 @@
         5,
         3,
         1,
-        1,
+        0,
         6,
         1,
         1
@@ -5415,7 +5415,7 @@
     },
     "Matapa aria": {
       "taxonId": 193961,
-      "count": 101,
+      "count": 102,
       "months": [
         10,
         9,
@@ -5428,7 +5428,7 @@
         13,
         7,
         15,
-        19
+        20
       ]
     },
     "Parnara bada": {
@@ -5577,7 +5577,7 @@
     },
     "Polytremis lubricans": {
       "taxonId": 323095,
-      "count": 18,
+      "count": 19,
       "months": [
         2,
         1,
@@ -5590,7 +5590,7 @@
         2,
         2,
         2,
-        3
+        4
       ]
     },
     "Baoris farri": {
@@ -5829,7 +5829,7 @@
     },
     "Telicota bambusae": {
       "taxonId": 337531,
-      "count": 55,
+      "count": 56,
       "months": [
         4,
         0,
@@ -5842,12 +5842,12 @@
         7,
         3,
         7,
-        8
+        9
       ]
     },
     "Cephrenes acalle": {
       "taxonId": 429790,
-      "count": 21,
+      "count": 22,
       "months": [
         4,
         2,
@@ -5860,7 +5860,7 @@
         3,
         1,
         0,
-        4
+        5
       ]
     }
   }
